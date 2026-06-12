@@ -1,0 +1,2 @@
+# HYGIEIA-An-Integrated-AI-Ecosystem-For-Multi-Disease-Prediction-
+HYGIEIA is an AI-powered healthcare platform for multi-disease prediction, including heart disease, diabetes, skin cancer, and breast cancer. It integrates Machine Learning, Retrieval-Augmented Generation (RAG), and LLM-driven explainability to deliver interpretable insights while ensuring secure medical record verification using SHA-256.
